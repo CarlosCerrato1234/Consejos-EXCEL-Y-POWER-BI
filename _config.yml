@@ -1,0 +1,73 @@
+# GitHub Pages Configuration
+title: "Tips de Excel y Power BI"
+description: "Guía completa con tips, trucos y mejores prácticas para Excel y Power BI"
+url: "https://tu-usuario.github.io"
+baseurl: "/tips-excel-power-bi"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+theme: minima
+
+# SEO settings
+lang: es
+author: "Excel & Power BI Tips Team"
+twitter:
+  username: excel_powerbi_tips
+  card: summary_large_image
+
+# Social links
+github_username: tu-usuario
+linkedin_username: excel-powerbi-tips
+
+# Google Analytics (opcional)
+# google_analytics: UA-XXXXXXXX-X
+
+# Exclude files from processing
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - .gitignore
+  - node_modules/
+  - vendor/
+
+# Include files
+include:
+  - _pages
+
+# Collections (para futuras expansiones)
+collections:
+  tips:
+    output: true
+    permalink: /:collection/:name/
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "tips"
+    values:
+      layout: "tip"
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Site settings
+timezone: America/Mexico_City
+encoding: utf-8
+
+# Performance
+sass:
+  style: compressed
+
+# Security
+safe: true
